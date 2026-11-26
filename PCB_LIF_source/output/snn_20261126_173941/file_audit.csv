@@ -1,0 +1,13 @@
+file,label,bias_V,n_cycles,segments,duration_s,status
+PCB_LIF_source\train-spiking\abiotic\26-11 ch4 abiotic inject 0.4V.csv,abiotic,0.4,0,48,604.2929999999999,included
+PCB_LIF_source\train-spiking\abiotic\26-11 ch4 abiotic inject 0.5V.csv,abiotic,0.5,0,27,338.35799999999995,included
+PCB_LIF_source\train-spiking\abiotic\26-11 ch4 abiotic inject 0.6V.csv,abiotic,0.6,0,25,314.40100000000007,included
+PCB_LIF_source\train-spiking\MR1\26-11 ch4 MR1 inject 0.4V.csv,MR1,0.4,527,105,605.7439999999999,included
+PCB_LIF_source\train-spiking\MR1\26-11 ch4 MR1 inject 0.5V.csv,MR1,0.5,311,62,371.2190000000001,included
+PCB_LIF_source\train-spiking\MR1\26-11 ch4 MR1 inject 0.6V.csv,MR1,0.6,0,25,318.251,included
+PCB_LIF_source\train-spiking\mutant\26-11 ch3 mutant inject 0.4V.csv,mutant,0.4,0,24,309.34800000000007,included
+PCB_LIF_source\train-spiking\mutant\26-11 ch3 mutant inject 0.5V.csv,mutant,0.5,63,12,302.44600000000014,included
+PCB_LIF_source\train-spiking\mutant\26-11 ch3 mutant inject 0.6V.csv,mutant,0.6,113,22,405.53,included
+PCB_LIF_source\train-spiking\SA\26-11 ch2 SA inject 0.4V.csv,SA,0.4,155,31,305.348,included
+PCB_LIF_source\train-spiking\SA\26-11 ch2 SA inject 0.5V.csv,SA,0.5,393,78,324.8040000000001,included
+PCB_LIF_source\train-spiking\SA\26-11 ch2 SA inject 0.6V.csv,SA,0.6,422,84,326.8040000000001,included

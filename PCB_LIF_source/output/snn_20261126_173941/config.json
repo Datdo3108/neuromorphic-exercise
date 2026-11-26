@@ -1,0 +1,17 @@
+{
+  "labels": [
+    "MR1",
+    "SA",
+    "abiotic",
+    "mutant"
+  ],
+  "n_train": 435,
+  "n_validation": 108,
+  "epochs": 160,
+  "seed": 20930,
+  "split": "segment",
+  "validation_accuracy": 1.0,
+  "validation_balanced_accuracy": 1.0,
+  "validation_macro_f1": 1.0,
+  "saved_model_reload_check": true
+}
